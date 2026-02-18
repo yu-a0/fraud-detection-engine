@@ -48,9 +48,3 @@ Points are assigned based on alert severity:
 
 ### Visualizing the Results
 The project includes a Python dashboard (`risk_dashboard.py`) that uses **Seaborn** to visualize the risk clusters. The most dangerous transactions are easily identified as high-score/high-amount outliers.
-
-### Graphs
-
-![Fraud Alert Frequency](chart_1_user_breakdown.png)
-
-![Fraud Analysis](chart_2_risk_scatter.png)
